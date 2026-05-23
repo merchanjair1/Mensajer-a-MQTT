@@ -1,0 +1,12 @@
+# Ignorar los certificados SSL/TLS y llaves privadas por seguridad
+config/*.key
+config/ca.key
+config/server.key
+
+# Ignorar la base de datos y logs de Mosquitto
+data/
+logs/
+
+# Ignorar carpetas generadas por Python
+__pycache__/
+*.pyc

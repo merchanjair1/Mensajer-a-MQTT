@@ -1,0 +1,390 @@
+1779411981: mosquitto version 2.1.2 starting
+1779411981: Config loaded from /mosquitto/config/mosquitto.conf.
+1779411981: Bridge support available.
+1779411981: Persistence support available.
+1779411981: TLS support available.
+1779411981: TLS-PSK support available.
+1779411981: Websockets support available.
+1779411981: Opening ipv4 listen socket on port 1883.
+1779411981: Opening ipv6 listen socket on port 1883.
+1779411981: Opening ipv4 listen socket on port 9001.
+1779411981: Opening ipv6 listen socket on port 9001.
+1779411981: mosquitto version 2.1.2 running
+1779412252: New connection from 172.18.0.1:38056 on port 9001.
+1779412252: Client 172.18.0.1 [172.18.0.1:38056] disconnected: bad socket read/write: Unknown error
+1779412253: New connection from 172.18.0.1:38068 on port 9001.
+1779412253: Client 172.18.0.1 [172.18.0.1:38068] disconnected: bad socket read/write: Unknown error
+1779412260: New connection from 172.18.0.1:36466 on port 1883.
+1779412260: Protocol error from 172.18.0.1:36466: First packet not CONNECT (47).
+1779412260: Client 172.18.0.1 [172.18.0.1:36466] disconnected: protocol error.
+1779412261: New connection from 172.18.0.1:36480 on port 1883.
+1779412261: Protocol error from 172.18.0.1:36480: First packet not CONNECT (47).
+1779412261: Client 172.18.0.1 [172.18.0.1:36480] disconnected: protocol error.
+1779413945: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1779475075: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1779485268: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1779487062: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1779488485: mosquitto version 2.1.2 starting
+1779488485: Config loaded from /mosquitto/config/mosquitto.conf.
+1779488485: Bridge support available.
+1779488485: Persistence support available.
+1779488485: TLS support available.
+1779488485: TLS-PSK support available.
+1779488485: Websockets support available.
+1779488485: Opening ipv4 listen socket on port 1883.
+1779488485: Opening ipv6 listen socket on port 1883.
+1779488485: Opening ipv4 listen socket on port 9001.
+1779488485: Opening ipv6 listen socket on port 9001.
+1779488485: mosquitto version 2.1.2 running
+1779488623: mosquitto version 2.1.2 terminating
+1779488623: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1779573293: mosquitto version 2.1.2 starting
+1779573293: Config loaded from /mosquitto/config/mosquitto.conf.
+1779573293: Bridge support available.
+1779573293: Persistence support available.
+1779573293: TLS support available.
+1779573293: TLS-PSK support available.
+1779573293: Websockets support available.
+1779573293: Opening ipv4 listen socket on port 1883.
+1779573293: Opening ipv6 listen socket on port 1883.
+1779573293: Opening ipv4 listen socket on port 9001.
+1779573293: Opening ipv6 listen socket on port 9001.
+1779573293: mosquitto version 2.1.2 running
+1779573766: mosquitto version 2.1.2 terminating
+1779573766: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1779573778: mosquitto version 2.1.2 starting
+1779573778: Config loaded from /mosquitto/config/mosquitto.conf.
+1779573778: Bridge support available.
+1779573778: Persistence support available.
+1779573778: TLS support available.
+1779573778: TLS-PSK support available.
+1779573778: Websockets support available.
+1779573778: Opening ipv4 listen socket on port 1883.
+1779573778: Error: Unable to load server key file "/mosquitto/config/certs/server.key". Check keyfile.
+1779573778: OpenSSL Error [0]: error:8000000D:system library::Permission denied
+1779573778: OpenSSL Error [1]: error:10080002:BIO routines::system lib
+1779573778: OpenSSL Error [2]: error:0A080002:SSL routines::system lib
+1779573778: mosquitto version 2.1.2 terminating
+1779573782: mosquitto version 2.1.2 starting
+1779573782: Config loaded from /mosquitto/config/mosquitto.conf.
+1779573782: Bridge support available.
+1779573782: Persistence support available.
+1779573782: TLS support available.
+1779573782: TLS-PSK support available.
+1779573782: Websockets support available.
+1779573782: Opening ipv4 listen socket on port 1883.
+1779573782: Error: Unable to load server key file "/mosquitto/config/certs/server.key". Check keyfile.
+1779573782: OpenSSL Error [0]: error:8000000D:system library::Permission denied
+1779573782: OpenSSL Error [1]: error:10080002:BIO routines::system lib
+1779573782: OpenSSL Error [2]: error:0A080002:SSL routines::system lib
+1779573782: mosquitto version 2.1.2 terminating
+1779573784: mosquitto version 2.1.2 starting
+1779573784: Config loaded from /mosquitto/config/mosquitto.conf.
+1779573784: Bridge support available.
+1779573784: Persistence support available.
+1779573784: TLS support available.
+1779573784: TLS-PSK support available.
+1779573784: Websockets support available.
+1779573784: Opening ipv4 listen socket on port 1883.
+1779573784: Error: Unable to load server key file "/mosquitto/config/certs/server.key". Check keyfile.
+1779573784: OpenSSL Error [0]: error:8000000D:system library::Permission denied
+1779573784: OpenSSL Error [1]: error:10080002:BIO routines::system lib
+1779573784: OpenSSL Error [2]: error:0A080002:SSL routines::system lib
+1779573784: mosquitto version 2.1.2 terminating
+1779573785: mosquitto version 2.1.2 starting
+1779573785: Config loaded from /mosquitto/config/mosquitto.conf.
+1779573785: Bridge support available.
+1779573785: Persistence support available.
+1779573785: TLS support available.
+1779573785: TLS-PSK support available.
+1779573785: Websockets support available.
+1779573785: Opening ipv4 listen socket on port 1883.
+1779573785: Error: Unable to load server key file "/mosquitto/config/certs/server.key". Check keyfile.
+1779573785: OpenSSL Error [0]: error:8000000D:system library::Permission denied
+1779573785: OpenSSL Error [1]: error:10080002:BIO routines::system lib
+1779573785: OpenSSL Error [2]: error:0A080002:SSL routines::system lib
+1779573785: mosquitto version 2.1.2 terminating
+1779573787: mosquitto version 2.1.2 starting
+1779573787: Config loaded from /mosquitto/config/mosquitto.conf.
+1779573787: Bridge support available.
+1779573787: Persistence support available.
+1779573787: TLS support available.
+1779573787: TLS-PSK support available.
+1779573787: Websockets support available.
+1779573787: Opening ipv4 listen socket on port 1883.
+1779573787: Error: Unable to load server key file "/mosquitto/config/certs/server.key". Check keyfile.
+1779573787: OpenSSL Error [0]: error:8000000D:system library::Permission denied
+1779573787: OpenSSL Error [1]: error:10080002:BIO routines::system lib
+1779573787: OpenSSL Error [2]: error:0A080002:SSL routines::system lib
+1779573787: mosquitto version 2.1.2 terminating
+1779573789: mosquitto version 2.1.2 starting
+1779573789: Config loaded from /mosquitto/config/mosquitto.conf.
+1779573789: Bridge support available.
+1779573789: Persistence support available.
+1779573789: TLS support available.
+1779573789: TLS-PSK support available.
+1779573789: Websockets support available.
+1779573789: Opening ipv4 listen socket on port 1883.
+1779573789: Error: Unable to load server key file "/mosquitto/config/certs/server.key". Check keyfile.
+1779573789: OpenSSL Error [0]: error:8000000D:system library::Permission denied
+1779573789: OpenSSL Error [1]: error:10080002:BIO routines::system lib
+1779573789: OpenSSL Error [2]: error:0A080002:SSL routines::system lib
+1779573789: mosquitto version 2.1.2 terminating
+1779573793: mosquitto version 2.1.2 starting
+1779573793: Config loaded from /mosquitto/config/mosquitto.conf.
+1779573793: Bridge support available.
+1779573793: Persistence support available.
+1779573793: TLS support available.
+1779573793: TLS-PSK support available.
+1779573793: Websockets support available.
+1779573793: Opening ipv4 listen socket on port 1883.
+1779573793: Error: Unable to load server key file "/mosquitto/config/certs/server.key". Check keyfile.
+1779573793: OpenSSL Error [0]: error:8000000D:system library::Permission denied
+1779573793: OpenSSL Error [1]: error:10080002:BIO routines::system lib
+1779573793: OpenSSL Error [2]: error:0A080002:SSL routines::system lib
+1779573793: mosquitto version 2.1.2 terminating
+1779573800: mosquitto version 2.1.2 starting
+1779573800: Config loaded from /mosquitto/config/mosquitto.conf.
+1779573800: Bridge support available.
+1779573800: Persistence support available.
+1779573800: TLS support available.
+1779573800: TLS-PSK support available.
+1779573800: Websockets support available.
+1779573800: Opening ipv4 listen socket on port 1883.
+1779573800: Error: Unable to load server key file "/mosquitto/config/certs/server.key". Check keyfile.
+1779573800: OpenSSL Error [0]: error:8000000D:system library::Permission denied
+1779573800: OpenSSL Error [1]: error:10080002:BIO routines::system lib
+1779573800: OpenSSL Error [2]: error:0A080002:SSL routines::system lib
+1779573800: mosquitto version 2.1.2 terminating
+1779573818: mosquitto version 2.1.2 starting
+1779573818: Config loaded from /mosquitto/config/mosquitto.conf.
+1779573818: Bridge support available.
+1779573818: Persistence support available.
+1779573818: TLS support available.
+1779573818: TLS-PSK support available.
+1779573818: Websockets support available.
+1779573818: Opening ipv4 listen socket on port 1883.
+1779573818: Error: Unable to load server key file "/mosquitto/config/certs/server.key". Check keyfile.
+1779573818: OpenSSL Error [0]: error:8000000D:system library::Permission denied
+1779573818: OpenSSL Error [1]: error:10080002:BIO routines::system lib
+1779573818: OpenSSL Error [2]: error:0A080002:SSL routines::system lib
+1779573818: mosquitto version 2.1.2 terminating
+1779573845: mosquitto version 2.1.2 starting
+1779573845: Config loaded from /mosquitto/config/mosquitto.conf.
+1779573845: Bridge support available.
+1779573845: Persistence support available.
+1779573845: TLS support available.
+1779573845: TLS-PSK support available.
+1779573845: Websockets support available.
+1779573845: Opening ipv4 listen socket on port 1883.
+1779573845: Error: Unable to load server key file "/mosquitto/config/certs/server.key". Check keyfile.
+1779573845: OpenSSL Error [0]: error:8000000D:system library::Permission denied
+1779573845: OpenSSL Error [1]: error:10080002:BIO routines::system lib
+1779573845: OpenSSL Error [2]: error:0A080002:SSL routines::system lib
+1779573845: mosquitto version 2.1.2 terminating
+1779573901: mosquitto version 2.1.2 starting
+1779573901: Config loaded from /mosquitto/config/mosquitto.conf.
+1779573901: Bridge support available.
+1779573901: Persistence support available.
+1779573901: TLS support available.
+1779573901: TLS-PSK support available.
+1779573901: Websockets support available.
+1779573901: Opening ipv4 listen socket on port 1883.
+1779573901: Error: Unable to load server key file "/mosquitto/config/certs/server.key". Check keyfile.
+1779573901: OpenSSL Error [0]: error:8000000D:system library::Permission denied
+1779573901: OpenSSL Error [1]: error:10080002:BIO routines::system lib
+1779573901: OpenSSL Error [2]: error:0A080002:SSL routines::system lib
+1779573901: mosquitto version 2.1.2 terminating
+1779573967: mosquitto version 2.1.2 starting
+1779573967: Config loaded from /mosquitto/config/mosquitto.conf.
+1779573967: Bridge support available.
+1779573967: Persistence support available.
+1779573967: TLS support available.
+1779573967: TLS-PSK support available.
+1779573967: Websockets support available.
+1779573967: Opening ipv4 listen socket on port 1883.
+1779573967: Error: Unable to load server key file "/mosquitto/config/certs/server.key". Check keyfile.
+1779573967: OpenSSL Error [0]: error:8000000D:system library::Permission denied
+1779573967: OpenSSL Error [1]: error:10080002:BIO routines::system lib
+1779573967: OpenSSL Error [2]: error:0A080002:SSL routines::system lib
+1779573967: mosquitto version 2.1.2 terminating
+1779574034: mosquitto version 2.1.2 starting
+1779574034: Config loaded from /mosquitto/config/mosquitto.conf.
+1779574034: Bridge support available.
+1779574034: Persistence support available.
+1779574034: TLS support available.
+1779574034: TLS-PSK support available.
+1779574034: Websockets support available.
+1779574034: Opening ipv4 listen socket on port 1883.
+1779574034: Error: Unable to load server key file "/mosquitto/config/certs/server.key". Check keyfile.
+1779574034: OpenSSL Error [0]: error:8000000D:system library::Permission denied
+1779574034: OpenSSL Error [1]: error:10080002:BIO routines::system lib
+1779574034: OpenSSL Error [2]: error:0A080002:SSL routines::system lib
+1779574034: mosquitto version 2.1.2 terminating
+1779574100: mosquitto version 2.1.2 starting
+1779574100: Config loaded from /mosquitto/config/mosquitto.conf.
+1779574100: Bridge support available.
+1779574100: Persistence support available.
+1779574100: TLS support available.
+1779574100: TLS-PSK support available.
+1779574100: Websockets support available.
+1779574100: Opening ipv4 listen socket on port 1883.
+1779574100: Error: Unable to load server key file "/mosquitto/config/certs/server.key". Check keyfile.
+1779574100: OpenSSL Error [0]: error:8000000D:system library::Permission denied
+1779574100: OpenSSL Error [1]: error:10080002:BIO routines::system lib
+1779574100: OpenSSL Error [2]: error:0A080002:SSL routines::system lib
+1779574100: mosquitto version 2.1.2 terminating
+1779574166: mosquitto version 2.1.2 starting
+1779574166: Config loaded from /mosquitto/config/mosquitto.conf.
+1779574166: Bridge support available.
+1779574166: Persistence support available.
+1779574166: TLS support available.
+1779574166: TLS-PSK support available.
+1779574166: Websockets support available.
+1779574166: Opening ipv4 listen socket on port 1883.
+1779574166: Error: Unable to load server key file "/mosquitto/config/certs/server.key". Check keyfile.
+1779574166: OpenSSL Error [0]: error:8000000D:system library::Permission denied
+1779574166: OpenSSL Error [1]: error:10080002:BIO routines::system lib
+1779574166: OpenSSL Error [2]: error:0A080002:SSL routines::system lib
+1779574166: mosquitto version 2.1.2 terminating
+1779574203: mosquitto version 2.1.2 starting
+1779574203: Config loaded from /mosquitto/config/mosquitto.conf.
+1779574203: Bridge support available.
+1779574203: Persistence support available.
+1779574203: TLS support available.
+1779574203: TLS-PSK support available.
+1779574203: Websockets support available.
+1779574203: Opening ipv4 listen socket on port 1883.
+1779574203: Error: Unable to load server key file "/mosquitto/config/certs/server.key". Check keyfile.
+1779574203: OpenSSL Error [0]: error:8000000D:system library::Permission denied
+1779574203: OpenSSL Error [1]: error:10080002:BIO routines::system lib
+1779574203: OpenSSL Error [2]: error:0A080002:SSL routines::system lib
+1779574203: mosquitto version 2.1.2 terminating
+1779574208: mosquitto version 2.1.2 starting
+1779574208: Config loaded from /mosquitto/config/mosquitto.conf.
+1779574208: Bridge support available.
+1779574208: Persistence support available.
+1779574208: TLS support available.
+1779574208: TLS-PSK support available.
+1779574208: Websockets support available.
+1779574208: Opening ipv4 listen socket on port 1883.
+1779574208: Error: Unable to load server key file "/mosquitto/config/certs/server.key". Check keyfile.
+1779574208: OpenSSL Error [0]: error:8000000D:system library::Permission denied
+1779574208: OpenSSL Error [1]: error:10080002:BIO routines::system lib
+1779574208: OpenSSL Error [2]: error:0A080002:SSL routines::system lib
+1779574208: mosquitto version 2.1.2 terminating
+1779574209: mosquitto version 2.1.2 starting
+1779574209: Config loaded from /mosquitto/config/mosquitto.conf.
+1779574209: Bridge support available.
+1779574209: Persistence support available.
+1779574209: TLS support available.
+1779574209: TLS-PSK support available.
+1779574209: Websockets support available.
+1779574209: Opening ipv4 listen socket on port 1883.
+1779574209: Error: Unable to load server key file "/mosquitto/config/certs/server.key". Check keyfile.
+1779574209: OpenSSL Error [0]: error:8000000D:system library::Permission denied
+1779574209: OpenSSL Error [1]: error:10080002:BIO routines::system lib
+1779574209: OpenSSL Error [2]: error:0A080002:SSL routines::system lib
+1779574209: mosquitto version 2.1.2 terminating
+1779574211: mosquitto version 2.1.2 starting
+1779574211: Config loaded from /mosquitto/config/mosquitto.conf.
+1779574211: Bridge support available.
+1779574211: Persistence support available.
+1779574211: TLS support available.
+1779574211: TLS-PSK support available.
+1779574211: Websockets support available.
+1779574211: Opening ipv4 listen socket on port 1883.
+1779574211: Error: Unable to load server key file "/mosquitto/config/certs/server.key". Check keyfile.
+1779574211: OpenSSL Error [0]: error:8000000D:system library::Permission denied
+1779574211: OpenSSL Error [1]: error:10080002:BIO routines::system lib
+1779574211: OpenSSL Error [2]: error:0A080002:SSL routines::system lib
+1779574211: mosquitto version 2.1.2 terminating
+1779574212: mosquitto version 2.1.2 starting
+1779574212: Config loaded from /mosquitto/config/mosquitto.conf.
+1779574212: Bridge support available.
+1779574212: Persistence support available.
+1779574212: TLS support available.
+1779574212: TLS-PSK support available.
+1779574212: Websockets support available.
+1779574212: Opening ipv4 listen socket on port 1883.
+1779574212: Error: Unable to load server key file "/mosquitto/config/certs/server.key". Check keyfile.
+1779574212: OpenSSL Error [0]: error:8000000D:system library::Permission denied
+1779574212: OpenSSL Error [1]: error:10080002:BIO routines::system lib
+1779574212: OpenSSL Error [2]: error:0A080002:SSL routines::system lib
+1779574212: mosquitto version 2.1.2 terminating
+1779574214: mosquitto version 2.1.2 starting
+1779574214: Config loaded from /mosquitto/config/mosquitto.conf.
+1779574214: Bridge support available.
+1779574214: Persistence support available.
+1779574214: TLS support available.
+1779574214: TLS-PSK support available.
+1779574214: Websockets support available.
+1779574214: Opening ipv4 listen socket on port 1883.
+1779574214: Error: Unable to load server key file "/mosquitto/config/certs/server.key". Check keyfile.
+1779574214: OpenSSL Error [0]: error:8000000D:system library::Permission denied
+1779574214: OpenSSL Error [1]: error:10080002:BIO routines::system lib
+1779574214: OpenSSL Error [2]: error:0A080002:SSL routines::system lib
+1779574214: mosquitto version 2.1.2 terminating
+1779574218: mosquitto version 2.1.2 starting
+1779574218: Config loaded from /mosquitto/config/mosquitto.conf.
+1779574218: Bridge support available.
+1779574218: Persistence support available.
+1779574218: TLS support available.
+1779574218: TLS-PSK support available.
+1779574218: Websockets support available.
+1779574218: Opening ipv4 listen socket on port 1883.
+1779574218: Error: Unable to load server key file "/mosquitto/config/certs/server.key". Check keyfile.
+1779574218: OpenSSL Error [0]: error:8000000D:system library::Permission denied
+1779574218: OpenSSL Error [1]: error:10080002:BIO routines::system lib
+1779574218: OpenSSL Error [2]: error:0A080002:SSL routines::system lib
+1779574218: mosquitto version 2.1.2 terminating
+1779574226: mosquitto version 2.1.2 starting
+1779574226: Config loaded from /mosquitto/config/mosquitto.conf.
+1779574226: Bridge support available.
+1779574226: Persistence support available.
+1779574226: TLS support available.
+1779574226: TLS-PSK support available.
+1779574226: Websockets support available.
+1779574226: Opening ipv4 listen socket on port 1883.
+1779574226: Error: Unable to load server key file "/mosquitto/config/certs/server.key". Check keyfile.
+1779574226: OpenSSL Error [0]: error:8000000D:system library::Permission denied
+1779574226: OpenSSL Error [1]: error:10080002:BIO routines::system lib
+1779574226: OpenSSL Error [2]: error:0A080002:SSL routines::system lib
+1779574226: mosquitto version 2.1.2 terminating
+1779574242: mosquitto version 2.1.2 starting
+1779574242: Config loaded from /mosquitto/config/mosquitto.conf.
+1779574242: Bridge support available.
+1779574242: Persistence support available.
+1779574242: TLS support available.
+1779574242: TLS-PSK support available.
+1779574242: Websockets support available.
+1779574242: Opening ipv4 listen socket on port 1883.
+1779574242: Error: Unable to load server key file "/mosquitto/config/certs/server.key". Check keyfile.
+1779574242: OpenSSL Error [0]: error:8000000D:system library::Permission denied
+1779574242: OpenSSL Error [1]: error:10080002:BIO routines::system lib
+1779574242: OpenSSL Error [2]: error:0A080002:SSL routines::system lib
+1779574242: mosquitto version 2.1.2 terminating
+1779574268: mosquitto version 2.1.2 starting
+1779574268: Config loaded from /mosquitto/config/mosquitto.conf.
+1779574268: Bridge support available.
+1779574268: Persistence support available.
+1779574268: TLS support available.
+1779574268: TLS-PSK support available.
+1779574268: Websockets support available.
+1779574268: Opening ipv4 listen socket on port 1883.
+1779574268: Error: Unable to load server key file "/mosquitto/config/certs/server.key". Check keyfile.
+1779574268: OpenSSL Error [0]: error:8000000D:system library::Permission denied
+1779574268: OpenSSL Error [1]: error:10080002:BIO routines::system lib
+1779574268: OpenSSL Error [2]: error:0A080002:SSL routines::system lib
+1779574268: mosquitto version 2.1.2 terminating
+1779574291: mosquitto version 2.1.2 starting
+1779574291: Config loaded from /mosquitto/config/mosquitto.conf.
+1779574291: Bridge support available.
+1779574291: Persistence support available.
+1779574291: TLS support available.
+1779574291: TLS-PSK support available.
+1779574291: Websockets support available.
+1779574291: Opening ipv4 listen socket on port 1883.
+1779574291: Opening ipv4 listen socket on port 9001.
+1779574291: mosquitto version 2.1.2 running
+1779574366: mosquitto version 2.1.2 terminating
